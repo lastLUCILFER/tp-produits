@@ -1,0 +1,16 @@
+{
+  "name": "tp-produits",
+  "version": "1.0.0",
+  "type": "module",
+   "scripts": {
+    "start": "node main.js"
+  },
+
+  "description": "",
+  "main": "index.js",
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+  
+}
